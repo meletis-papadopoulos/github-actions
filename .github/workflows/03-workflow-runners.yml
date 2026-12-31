@@ -9,8 +9,9 @@ jobs:
     steps:
       - name: Show OS
         run: |
-          "This job is running on an Ubuntu runner."
-          echo ${RUNNER_OS}
+          echo "This job is running on an Ubuntu runner."
+          cat /etc/os-release
+          echo "Runner OS: ${RUNNER_OS}"
 
   windows-echo:
     runs-on: windows-latest
