@@ -10,7 +10,8 @@ jobs:
       - name: Show OS
         run: |
           echo "This job is running on an Ubuntu runner."
-          cat /etc/os-release
+          whoami
+          uname -a
           echo "Runner OS: ${RUNNER_OS}"
 
   windows-echo:
